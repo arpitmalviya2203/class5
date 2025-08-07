@@ -1,0 +1,24 @@
+*{
+    margin:0;
+    padding:0;
+}
+.box1{
+    height:70vh;
+    width:100vw;
+    background-color: aqua;
+}
+
+.insideBox{
+    position:sticky;
+    /* bottom:0; */
+    top:100px;
+    height:100px;
+    width:100px;
+    background-color: rgb(4, 255, 0);
+}
+
+.box2{
+    height:800px;
+    width:500px;
+    background-color: rgb(240, 12, 111);
+}

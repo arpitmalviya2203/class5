@@ -1,0 +1,60 @@
+.head{
+    position:relative;
+    height:200px;
+    width:200px;
+    background-color:#ff0000;
+    border-radius:50%;
+    
+
+}
+
+.leftEye{
+    position:absolute;
+    height:18px;
+    width:40px;
+    border-radius:50%;
+    background-color:rgb(0, 0, 0);
+    top:25%;
+    left:18%  
+}
+
+.leftEyeBall{
+    position:relative;
+    height:10px;
+    width:10px;
+    border-radius:50%;
+    background-color:yellow;
+    left:15px;
+    top:5px;
+}
+
+.rightEye{
+    position:absolute;
+    height:18px;
+    width:40px;
+    border-radius:50%;
+    background-color:rgb(0, 0, 0);
+    top:25%;
+    right:18%;
+}
+
+.rightEyeBall{
+    position:relative;
+    height:10px;
+    width:10px;
+    border-radius:50%;
+    background-color:yellow;
+    left:15px;
+    top:5px;
+}
+
+.smileBox{
+    position:absolute;
+    height:30px;
+    width:80px;
+    background-color: rgb(255, 0, 0);
+    border-bottom:8px solid rgb(247, 255, 13);
+    border-radius: 50%;
+    top:110px;
+    left:60px;
+}

@@ -1,0 +1,29 @@
+*{
+    /* margin:0; */
+    /* padding:0; */
+    /* box-sizing:border-box; */
+}
+/* div{
+    border:15px solid black;
+    width:150px;
+    height:150px;
+    background-color: blue;
+    color:white;
+    font-weight: bolder;
+    font-size:30px;
+    padding: 20px;
+    margin:5px;
+} */
+
+/* div{
+   height:30vh;
+   width:15vw;
+   background-color: yellow;
+   color:red;
+   padding:10px;
+
+} */
+
+div{
+    position:relative;
+}
